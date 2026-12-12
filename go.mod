@@ -2,7 +2,7 @@ module github.com/grafana/xk6-subcommand-httpbin
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/mccutchen/go-httpbin/v2 v2.26.0

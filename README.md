@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This extension is no longer maintained by Grafana Labs.** You're welcome to fork it and continue its development under your own namespace.
+
 # xk6-subcommand-httpbin
 
 **httpbin subcommand extension for k6**
